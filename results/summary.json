@@ -1,0 +1,346 @@
+{
+  "data": {
+    "records": 740,
+    "employees": 36,
+    "absences": 696,
+    "absent_employees": 33,
+    "disciplinary_entries": 40,
+    "other_records_without_hours": 4,
+    "misfiled": 1,
+    "hours": 5124,
+    "most_absences_of_one_employee": 112
+  },
+  "records": {
+    "between_employees": 0.664771,
+    "personal": {
+      "2": {
+        "silhouette": 0.22319,
+        "agreement": 0.085706
+      },
+      "10": {
+        "silhouette": 0.588906,
+        "agreement": 0.586557
+      },
+      "36": {
+        "silhouette": 0.997297,
+        "agreement": 1.0
+      }
+    },
+    "all_columns_best_agreement": 0.768734
+  },
+  "employees": {
+    "tests": {
+      "Shuffled columns": {
+        "k-medoids": {
+          "p_value": 0.483,
+          "clusters": 1
+        },
+        "k-means": {
+          "p_value": 0.158,
+          "clusters": 1
+        },
+        "Ward": {
+          "p_value": 0.393,
+          "clusters": 1
+        }
+      },
+      "Correlated, one group": {
+        "k-medoids": {
+          "p_value": 0.841,
+          "clusters": 1
+        },
+        "k-means": {
+          "p_value": 0.997,
+          "clusters": 1
+        },
+        "Ward": {
+          "p_value": 0.991,
+          "clusters": 1
+        }
+      }
+    },
+    "stability": {
+      "2": {
+        "real": 0.795186,
+        "shuffled": 0.888582,
+        "at_least_as_stable": 0.85
+      },
+      "3": {
+        "real": 0.792848,
+        "shuffled": 0.754972,
+        "at_least_as_stable": 0.33
+      },
+      "4": {
+        "real": 0.711728,
+        "shuffled": 0.708661,
+        "at_least_as_stable": 0.54
+      },
+      "5": {
+        "real": 0.753374,
+        "shuffled": 0.682578,
+        "at_least_as_stable": 0.21
+      },
+      "6": {
+        "real": 0.716111,
+        "shuffled": 0.691902,
+        "at_least_as_stable": 0.4
+      }
+    },
+    "power": {
+      "0.0": 0.07,
+      "0.5": 0.11,
+      "1.0": 0.885
+    },
+    "lineup": {
+      "real": "D",
+      "silhouettes": {
+        "A": 0.124689,
+        "B": 0.093276,
+        "C": 0.105731,
+        "D": 0.122819
+      }
+    }
+  },
+  "absences": {
+    "tests": {
+      "Shuffled columns": {
+        "k-medoids": {
+          "p_value": 0.005,
+          "clusters": 2
+        },
+        "k-means": {
+          "p_value": 0.005,
+          "clusters": 2
+        },
+        "Ward": {
+          "p_value": 0.005,
+          "clusters": 3
+        }
+      },
+      "Shuffled within each employee": {
+        "k-medoids": {
+          "p_value": 0.005,
+          "clusters": 2
+        },
+        "k-means": {
+          "p_value": 0.005,
+          "clusters": 2
+        },
+        "Ward": {
+          "p_value": 0.005,
+          "clusters": 3
+        }
+      }
+    },
+    "surplus": {
+      "1": 0.0,
+      "2": 0.033011,
+      "3": 0.032371,
+      "4": 0.025994,
+      "5": 0.022617,
+      "6": 0.02478,
+      "7": 0.02326,
+      "8": 0.025495
+    },
+    "stability": {
+      "2": 0.883981,
+      "3": 0.60405,
+      "4": 0.710913,
+      "5": 0.71938,
+      "6": 0.877531
+    },
+    "clusters": {
+      "short": {
+        "absences": 408,
+        "appointments": 383,
+        "diagnoses": 14,
+        "unjustified": 11,
+        "median_hours": 2.0,
+        "day_or_more": 0.120098
+      },
+      "long": {
+        "absences": 288,
+        "appointments": 18,
+        "diagnoses": 248,
+        "unjustified": 22,
+        "median_hours": 8.0,
+        "day_or_more": 0.770833
+      }
+    },
+    "in_both_clusters": {
+      "employees": 29,
+      "with_five_or_more": 25,
+      "all_with_five_or_more": 26
+    },
+    "length_shares": {
+      "up_to_4": 0.599138,
+      "5_to_7": 0.011494,
+      "8_or_more": 0.389368
+    },
+    "day_or_more": {
+      "Appointment": {
+        "value": 0.154613,
+        "low": 0.088886,
+        "high": 0.278481
+      },
+      "Diagnosis": {
+        "value": 0.70229,
+        "low": 0.608532,
+        "high": 0.800021
+      },
+      "Unjustified": {
+        "value": 0.757576,
+        "low": 0.583333,
+        "high": 0.847826
+      }
+    },
+    "median_hours": {
+      "Appointment": 2.0,
+      "Diagnosis": 8.0,
+      "Unjustified": 8.0
+    }
+  },
+  "concentration": {
+    "employees_for_half": {
+      "value": 7,
+      "low": 5,
+      "high": 9
+    },
+    "their_share": {
+      "value": 0.530055,
+      "low": 0.42448,
+      "high": 0.653747
+    },
+    "their_share_by_chance": {
+      "value": 0.340186,
+      "low": 0.302298,
+      "high": 0.382909
+    },
+    "long_absences": {
+      "count": 44,
+      "share_of_absences": 0.063218,
+      "share_of_hours": 0.416862,
+      "employees": 16
+    },
+    "persistence": {
+      "absences": {
+        "value": 0.669741,
+        "low": 0.404032,
+        "high": 0.829757
+      },
+      "hours": {
+        "value": 0.621115,
+        "low": 0.353911,
+        "high": 0.798081
+      }
+    }
+  },
+  "reasons": {
+    "shares": {
+      "Diseases of the musculoskeletal system": {
+        "value": 0.164325,
+        "low": 0.086148,
+        "high": 0.261204
+      },
+      "Injury and poisoning": {
+        "value": 0.142272,
+        "low": 0.064986,
+        "high": 0.225457
+      },
+      "Medical consultation": {
+        "value": 0.082748,
+        "low": 0.056479,
+        "high": 0.114693
+      },
+      "Dental consultation": {
+        "value": 0.065379,
+        "low": 0.028455,
+        "high": 0.107894
+      },
+      "Diseases of the digestive system": {
+        "value": 0.057963,
+        "low": 0.021435,
+        "high": 0.105455
+      },
+      "Patient follow-up": {
+        "value": 0.057182,
+        "low": 0.024141,
+        "high": 0.10751
+      },
+      "Diseases of the respiratory system": {
+        "value": 0.053864,
+        "low": 0.023202,
+        "high": 0.091943
+      },
+      "Unjustified absence": {
+        "value": 0.046838,
+        "low": 0.019515,
+        "high": 0.085717
+      },
+      "Symptoms and abnormal findings": {
+        "value": 0.04235,
+        "low": 0.016352,
+        "high": 0.076171
+      },
+      "Diseases of the skin": {
+        "value": 0.036495,
+        "low": 0.002778,
+        "high": 0.086283
+      },
+      "Infectious and parasitic diseases": {
+        "value": 0.035519,
+        "low": 0.013029,
+        "high": 0.073169
+      },
+      "Diseases of the nervous system": {
+        "value": 0.033372,
+        "low": 0.004448,
+        "high": 0.08837
+      },
+      "Diseases of the genitourinary system": {
+        "value": 0.032592,
+        "low": 0.009306,
+        "high": 0.069833
+      },
+      "Diseases of the eye": {
+        "value": 0.029274,
+        "low": 0.012749,
+        "high": 0.051617
+      },
+      "Laboratory examination": {
+        "value": 0.021077,
+        "low": 0.011238,
+        "high": 0.036347
+      },
+      "12 other reasons (fewer than 5 employees each)": {
+        "value": 0.098751,
+        "low": 0.046903,
+        "high": 0.152963
+      }
+    },
+    "top_two": {
+      "value": 0.306596,
+      "low": 0.202985,
+      "high": 0.412209
+    },
+    "first_leads": 0.6265
+  },
+  "attributes": {
+    "clear_if_independent": 4,
+    "clear_by_employee": {
+      "transport_expense": {
+        "value": 0.228972,
+        "low": 0.075921,
+        "high": 0.359165
+      },
+      "children": {
+        "value": 0.207724,
+        "low": 0.028792,
+        "high": 0.337815
+      }
+    },
+    "times_wider": 2.45373,
+    "strongest_with_total_hours": 0.245224,
+    "joint_p_value": 0.8075
+  }
+}
